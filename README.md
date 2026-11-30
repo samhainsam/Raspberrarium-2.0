@@ -1,6 +1,6 @@
 # Raspberrarium-2.0
 
-Based on [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium).
+A MicroPython terrarium lighting and environmental monitoring system based on mommotti’s raspberrarium project [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium).
 
 This project evolves the original idea for **MicroPython** on a **Raspberry Pi Pico W**, adding an HDC1080 temperature and humidity sensor, a local webinterface and real sensor readings.
 
