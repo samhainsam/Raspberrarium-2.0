@@ -6,7 +6,7 @@ This project evolves the original idea for **MicroPython** on a **Raspberry Pi P
 
 The project controls a WS2812B LED strip according to the solar cycle and the moon phase, and shows the temperature and humidity measured by an HDC1080 sensor.
 
-<img width="200" height="400" alt="IMG_8699" src="https://github.com/user-attachments/assets/09a30a17-455f-4adc-8384-1105e04d8502" />
+<img width="200" height="300" alt="IMG_8699" src="https://github.com/user-attachments/assets/09a30a17-455f-4adc-8384-1105e04d8502" />
 
 ## Objective
 
