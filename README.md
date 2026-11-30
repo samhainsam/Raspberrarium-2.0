@@ -2,9 +2,9 @@
 
 Based on [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium).
 
-This project evolves the original idea for MicroPython on a Raspberry Pi Pico W, adding an HDC1080 temperature and humidity sensor, a local webinterface and real sensor readings.
+This project evolves the original idea for **MicroPython** on a **Raspberry Pi Pico W**, adding an HDC1080 temperature and humidity sensor, a local webinterface and real sensor readings.
 
-Monitoring and lighting system for a terrarium developed with **MicroPython** in a **Raspberry Pi Pico W**. The project controls a WS2812B LED strip according to the solar cycle and the moon phase, and shows the temperature and humidity measured by an HDC1080 sensor.
+The project controls a WS2812B LED strip according to the solar cycle and the moon phase, and shows the temperature and humidity measured by an HDC1080 sensor.
 
 ## Objective
 
