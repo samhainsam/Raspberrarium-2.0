@@ -51,6 +51,9 @@ readings through a local web interface.
    seconds.
 7. It serves a local web page with the current readings.
 
+<img width="400" height="700" alt="IMG_9271" src="https://github.com/user-attachments/assets/0acc3050-1ba5-479c-8ea9-8e35a3c0f716" />
+
+
 ## Repository structure
 
 ```text
@@ -84,7 +87,6 @@ addresses or configuration details.
 
 ## Future improvements
 
-- Add Tailscale or another private-network solution for remote access.
 - Store sensor readings in a log.
 - Add graphs for temperature and humidity.
 - Add alerts when values leave a safe range.
