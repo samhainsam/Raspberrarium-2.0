@@ -10,14 +10,10 @@ import machine
 import neopixel
 import socket
 from machine import SoftI2C, Pin
-from config import WIFI_SSID, WIFI_PASSWORD
-
 # ---------------------------------------------------------------------------
 # CONFIG WiFi
 # ---------------------------------------------------------------------------
-WIFI_SSID     = "YOUR_WIFI"
-WIFI_PASSWORD = "YOUR_PASSWORD"
-
+from config import WIFI_SSID, WIFI_PASSWORD
 # ---------------------------------------------------------------------------
 # CONFIG Importaciones
 # ---------------------------------------------------------------------------
