@@ -108,6 +108,12 @@ addresses or configuration details.
 
 Project developed by samhainsam, with support from [my husband](https://github.com/idrode) for soldering.
 
+## Project story
+
+You can read more about the process and see additional photos here:
+
+[Rasperarrium 2.0 or Raspberrarium: the comeback — Ko-fi]([https://ko-fi.com/post/woooo-woooo-Im-excited-M8P528U65T](https://ko-fi.com/post/RASPBERRARIUM-2-0-Raspberrarium-the-comeback-or-I6L724IY7C))
+
 ## Credits
 
 - Original project: [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium)
