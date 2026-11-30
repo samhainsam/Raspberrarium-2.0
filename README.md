@@ -6,6 +6,8 @@ This project evolves the original idea for **MicroPython** on a **Raspberry Pi P
 
 The project controls a WS2812B LED strip according to the solar cycle and the moon phase, and shows the temperature and humidity measured by an HDC1080 sensor.
 
+<img width="400" height="700" alt="IMG_8699" src="https://github.com/user-attachments/assets/09a30a17-455f-4adc-8384-1105e04d8502" />
+
 ## Objective
 
 Create a terrarium lighting system that follows the natural day-night cycle,
