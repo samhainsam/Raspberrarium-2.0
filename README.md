@@ -1,5 +1,7 @@
 # Raspberrarium-2.0
 
+Based on [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium).
+
 Monitoring and lighting system for a terrarium developed with **MicroPython** in a **Raspberry Pi Pico W**. The project controls a WS2812B LED strip according to the solar cycle and the moon phase, and shows the temperature and humidity measured by an HDC1080 sensor.
 
 ## Objective
