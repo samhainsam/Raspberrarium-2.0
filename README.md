@@ -103,5 +103,4 @@ addresses or configuration details.
 
 ## Authorship
 
-Project developed by samhainsam, with support from https://github.com/idrode
-for soldering.
+Project developed by samhainsam, with support from [my husband](https://github.com/idrode) for soldering.
