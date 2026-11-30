@@ -107,3 +107,8 @@ addresses or configuration details.
 ## Authorship
 
 Project developed by samhainsam, with support from [my husband](https://github.com/idrode) for soldering.
+
+## Credits
+
+- Original project: [mommotti/raspberrarium](https://github.com/mommotti/raspberrarium)
+- HDC1080 MicroPython driver: [mcauser/micropython-hdc1080](https://github.com/mcauser/micropython-hdc1080)
