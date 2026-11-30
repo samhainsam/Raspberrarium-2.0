@@ -1,4 +1,4 @@
-# Raspberrarium-2.0
+# Raspberrarium 2.0
 
 A MicroPython terrarium lighting and environmental monitoring system for a Raspberry Pi Pico W. It controls a WS2812B LED strip according to the solar cycle and moon phase, while displaying real temperature and humidity readings from an HDC1080 sensor.
 
