@@ -9,7 +9,7 @@ import ntptime
 import machine
 import neopixel
 import socket
-from machine import SoftI2C, Pin
+from machine import Pin
 # ---------------------------------------------------------------------------
 # CONFIG WiFi
 # ---------------------------------------------------------------------------
