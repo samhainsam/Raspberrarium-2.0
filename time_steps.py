@@ -9,12 +9,12 @@ CONFIGURA TU UBICACION ABAJO.
 import math
 
 # ---------------------------------------------------------------------------
-# CONFIGURACION DE UBICACION — edita esto
+# CONFIGURACION DE UBICACION — 
 # ---------------------------------------------------------------------------
 
-LATITUDE         = 48.85   # latitud de tu ciudad
-LONGITUDE        = 2.35   # longitud de tu ciudad
-UTC_OFFSET_HOURS = 2       # Francia/Espana verano=+2, invierno=+1
+LATITUDE         = xx.xx   # latitud de tu ciudad
+LONGITUDE        = x.xx   # longitud de tu ciudad
+UTC_OFFSET_HOURS = x      # Francia/Espana verano=+2, invierno=+1
 
 # ---------------------------------------------------------------------------
 # CONFIGURACION DE HARDWARE
