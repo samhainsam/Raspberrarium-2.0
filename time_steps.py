@@ -12,7 +12,7 @@ import math
 
 LATITUDE         = xx.xx   # latitud de tu ciudad
 LONGITUDE        = x.xx   # longitud de tu ciudad
-UTC_OFFSET_HOURS = x      # Francia/Espana verano=+2, invierno=+1
+UTC_OFFSET_HOURS = x      # país
 
 # ---------------------------------------------------------------------------
 # CONFIGURACION DE HARDWARE
