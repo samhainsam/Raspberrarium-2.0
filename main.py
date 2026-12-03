@@ -1,6 +1,5 @@
 """
-Raspberrarium — main.py VERSIÓN FINAL
-TODO se inicializa dentro de main(), nada global
+Raspberrarium — main.py 
 """
 
 import time
