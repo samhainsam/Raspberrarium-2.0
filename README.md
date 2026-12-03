@@ -31,7 +31,7 @@ readings through a local web interface.
 - HDC1080 temperature and humidity sensor
 - Power supply
 - Cables
-  
+
 ## Software
 
 - MicroPython
