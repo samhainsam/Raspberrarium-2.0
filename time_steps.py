@@ -2,8 +2,6 @@
 Raspberrarium — time_steps.py adaptado para MicroPython / Raspberry Pi Pico W
 Version 3 LEDs (izquierda / centro / derecha)
 
-Sin dependencias externas — todo es matematica pura.
-CONFIGURA TU UBICACION ABAJO.
 """
 
 import math
