@@ -62,12 +62,9 @@ raspberrarium/
 ├── main.py
 ├── hdc1080.py
 ├── time_steps.py
-├── config_example.py
+├── config.py
 ├── README.md
-└── images/
-    ├── raspberrarium.jpg
-    ├── wiring.jpg
-    └── web_interface.png
+
 ```
 
 ## Installation
