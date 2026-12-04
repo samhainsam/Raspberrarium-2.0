@@ -51,8 +51,12 @@ readings through a local web interface.
 6. It reads temperature and humidity from the HDC1080 sensor every five
    seconds.
 7. It serves a local web page with the current readings.
+   
+<img width="400" height="700" alt="IMG_8649" src="https://github.com/user-attachments/assets/596dbfa5-561a-4c9f-9e7d-f3490f46ee10" />
 
 <img width="400" height="700" alt="IMG_9271" src="https://github.com/user-attachments/assets/0acc3050-1ba5-479c-8ea9-8e35a3c0f716" />
+
+<img width="400" height="700" alt="IMG_8655" src="https://github.com/user-attachments/assets/eca8ca61-46f2-4dc8-a02f-ae55a0a7a162" />
 
 
 ## Repository structure
